@@ -14,9 +14,15 @@
 
 ## 真机演示
 
-**[观看问心 Demo（2 分 29 秒）](https://github.com/David1975d/wenxin-public/releases/download/v0.3.45-preview.1/wenxin-demo.mp4)**
-
 演示将不同日期的脱敏输入片段集中到同一天，展示每日回顾、原文核对、表达分析和备忘录。
+
+<p align="center">
+  <img src="design/wenxin-demo.webp" width="360" alt="问心真机演示，从每日回顾打开原文依据，再查看表达分析和备忘录">
+</p>
+
+<p align="center">
+  2 分 29 秒 · 循环播放 · <a href="https://github.com/David1975d/wenxin-public/releases/download/v0.3.45-preview.1/wenxin-demo.mp4">下载高清 MP4</a>
+</p>
 
 ## 一天结束后，你会看到什么
 
