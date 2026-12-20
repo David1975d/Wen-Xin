@@ -38,7 +38,7 @@ $env:KEYSTORE_PROPERTIES = 'D:\private-signing\keystore.properties'
 ## 获取对应版本源码
 
 ~~~powershell
-git clone --branch v0.3.45-preview.1 --recurse-submodules https://github.com/David1975d/wenxin-public.git wenxin
+git clone --branch v0.3.45-preview.1 --recurse-submodules https://github.com/David1975d/Wen-Xin.git wenxin
 cd wenxin
 ~~~
 

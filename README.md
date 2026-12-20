@@ -10,7 +10,7 @@
 
 **Android · 小范围试用**
 
-**[下载 0.3.45 预览版 APK](https://github.com/David1975d/wenxin-public/releases/tag/v0.3.45-preview.1)** · [安装与密钥配置](安装与配置.md)
+**[下载 0.3.45 预览版 APK](https://github.com/David1975d/Wen-Xin/releases/tag/v0.3.45-preview.1)** · [安装与密钥配置](安装与配置.md)
 
 ## 真机演示
 
@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  2 分 29 秒 · 循环播放 · <a href="https://github.com/David1975d/wenxin-public/releases/download/v0.3.45-preview.1/wenxin-demo.mp4">下载高清 MP4</a>
+  2 分 29 秒 · 循环播放 · <a href="https://github.com/David1975d/Wen-Xin/releases/download/v0.3.45-preview.1/wenxin-demo.mp4">下载高清 MP4</a>
 </p>
 
 ## 一天结束后，你会看到什么
@@ -48,8 +48,8 @@
 - **云端回顾单独授权。** 开启后，用于回顾的片段才会发送到你配置的服务。你可以单独暂停记录、关闭云端回顾，或按日期删除本机记录与回顾。
 - **回顾可以核对。** 它依据已保存的输入，可能遗漏或误解上下文。遇到不确定的内容，可以回到原文，按自己的理解判断。
 
-## 试用进展
+## 试用条件
 
-问心目前处于 Android 小范围试用阶段，已提供 ARM64 签名预览安装包。基础输入可以独立使用；每日回顾需要用户自行配置兼容的模型服务、模型名称和 API Key，并单独授权。当前主要验证日常输入、按日回顾和原文核对，其他机型和模型服务仍需扩大验证。
+预览版适用于 Android 6.0 及以上的 ARM64 手机。基础输入无需密钥。使用每日回顾时，请填写兼容的模型服务地址、模型名称和自己的 API Key，并单独授权云端回顾。
 
 [产品需求文档](PRD-问心输入法.md) · [版本说明](CHANGELOG.md) · [构建指南](wenxin-android/WENXIN.md) · [隐私说明](wenxin-android/PRIVACY.md) · [许可证](LICENSE)
